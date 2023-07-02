@@ -2,6 +2,16 @@ I thought about what I could tell in my personal blog. And first of all I came u
 
 Here are some things I will write about
 
+# Education
+* 11 Grade
+* SPbPU
+* Cukurova
+* SPbSU + YSDA
+
+# Hackathons
+* vk
+* HACKUNIVERSITY
+* Хакатон Труда 2
 
 # Sports
 * 2016
@@ -18,4 +28,4 @@ Here are some things I will write about
     * [Finish](https://web.archive.org/web/20170815071628/http://pentathlon-russia.ru/news/2856.htm)
 * 2021 - Strava Marathon with Tyapa
 * 2022 - White Nights
-* [Draft] 2023 - Riekkalansaari Trail
+* [Upcoming] 2023 - Riekkalansaari Trail
