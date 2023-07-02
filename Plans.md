@@ -2,6 +2,12 @@ I thought about what I could tell in my personal blog. And first of all I came u
 
 Here are some things I will write about
 
+# Experience
+* JetBrains + paper
+* Online Courses
+* Huawei
+* Yandex
+
 # Education
 * 11 Grade
 * SPbPU
