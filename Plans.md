@@ -2,6 +2,10 @@ I thought about what I could tell in my personal blog. And first of all I came u
 
 Here are some things I will write about
 
+# Teaching 
+* Summer School experience
+* [Upcoming] Assistance
+
 # Experience
 * JetBrains + paper
 * Online Courses
