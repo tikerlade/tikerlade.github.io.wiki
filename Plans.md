@@ -38,4 +38,5 @@ Here are some things I will write about
     * [Finish](https://web.archive.org/web/20170815071628/http://pentathlon-russia.ru/news/2856.htm)
 * 2021 - Strava Marathon with Tyapa
 * 2022 - White Nights
+* 2023 - Huawei Running
 * [Upcoming] 2023 - Riekkalansaari Trail
