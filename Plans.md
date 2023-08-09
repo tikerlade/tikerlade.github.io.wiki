@@ -37,6 +37,7 @@ Here are some things I will write about
     * [Start](https://web.archive.org/web/20170814004316/http://pentathlon-russia.ru/news/2855.htm)
     * [Finish](https://web.archive.org/web/20170815071628/http://pentathlon-russia.ru/news/2856.htm)
     * [photos](http://junior-sport.su/content/news/load_news?id=1288)
+    * [tass](https://tass.ru/sport/4482206/amp?utm_source=google.com&utm_medium=organic&utm_campaign=google.com&utm_referrer=google.com)
 * 2021 - Strava Marathon with Tyapa
 * 2022 - White Nights
 * 2023 - Huawei Running
